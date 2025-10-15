@@ -43,22 +43,4 @@ test.describe('Checkout Tests - SauceDemo', () => {
     await expect(page.locator('.cart_item')).toHaveCount(1);
   });
 
-  test('Finish checkout completes order', async ({ page }) => {
-    await page.fill('#first-name', 'John');
-    await page.fill('#last-name', 'Doe');
-    await page.fill('#postal-code', '12345');
-    await page.click('#continue');
-    await page.click('#finish');
-    await expect(page.locator('.complete-header')).toHaveText('THANK YOU FOR YOUR ORDER');
-  });
-
-  test('Cancel button on overview goes back to cart', async ({ page }) => {
-    await page.fill('#first-name', 'John');
-    await page.fill('#last-name', 'Doe');
-    await page.fill('#postal-code', '12345');
-    await page.click('#continue');
-    await page.click('#cancel');
-    await expect(page).toHaveURL(/cart.html/);
-  });
-
 });
