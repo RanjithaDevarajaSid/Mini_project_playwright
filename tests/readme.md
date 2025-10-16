@@ -9,3 +9,6 @@ Ensures the shopping cart updates correctly as products are added or removed, va
 
 checkout.spec.js
 Covers the multi-step checkout process including form validation, proceeding through checkout stages, reviewing the order overview, and confirming order completion, ensuring a smooth purchase flow.
+
+emulation.spec.js
+This script demonstrates how to use Playwright for mobile device emulation to test how the website SauceDemo appears and behaves on a mobile device, specifically an iPhone 11.
